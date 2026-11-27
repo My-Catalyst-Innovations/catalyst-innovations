@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "edition": "2026-11-27",
+    "slug": "check-automated-report-totals",
+    "publicationId": "d7903c7a-37a0-4336-9c35-a68d7720b4b5",
+    "documentFingerprint": "af7d4e69974082d7da58e79769233c2f068b842bb9f011ceaa081256f44558e3",
+    "inputFingerprint": "b77a9d26df06221795ec4aa80484b55cfafebde3b3f6a66672340495ea785b3a",
+    "bodyFingerprint": "406bf8bb4a345a7676709b84599995d9805cc8d27221c684a26ab639c4018b59",
+    "savedAt": "2026-11-27T13:01:36.753Z"
+  }
+]
