@@ -7,5 +7,14 @@
     "inputFingerprint": "b77a9d26df06221795ec4aa80484b55cfafebde3b3f6a66672340495ea785b3a",
     "bodyFingerprint": "406bf8bb4a345a7676709b84599995d9805cc8d27221c684a26ab639c4018b59",
     "savedAt": "2026-11-27T13:01:36.753Z"
+  },
+  {
+    "edition": "2026-12-04",
+    "slug": "shared-inbox-request-ownership",
+    "publicationId": "5be52457-a05d-43e8-a127-242080037af8",
+    "documentFingerprint": "2e22c735a123f78640f9abfba3f1856e055eaab6560e7fa90a1fab171cec69e0",
+    "inputFingerprint": "abbccf465b0cf1a788dd8dbac6d42a12dc91e2e14f816e622013271b8132b994",
+    "bodyFingerprint": "b5c5204cb3c7819370dc0b9506aa22e0ce109282ebf30d57ff2d68a4ae6cfcbf",
+    "savedAt": "2026-12-04T13:00:58.805Z"
   }
 ]
