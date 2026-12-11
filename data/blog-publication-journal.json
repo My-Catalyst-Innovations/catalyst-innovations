@@ -16,5 +16,14 @@
     "inputFingerprint": "abbccf465b0cf1a788dd8dbac6d42a12dc91e2e14f816e622013271b8132b994",
     "bodyFingerprint": "b5c5204cb3c7819370dc0b9506aa22e0ce109282ebf30d57ff2d68a4ae6cfcbf",
     "savedAt": "2026-12-04T13:00:58.805Z"
+  },
+  {
+    "edition": "2026-12-11",
+    "slug": "job-material-returns-inventory-cost",
+    "publicationId": "561aea3c-c869-40fe-9a8f-62e712bef92e",
+    "documentFingerprint": "0e7a9d7f39d5b4b63075a184c872ed74c94a978861ef5979cb491441ce72fffa",
+    "inputFingerprint": "b9bd2cf790236ec7f223c26f7094466771f8cae298ace1d6d1359b2c675b8130",
+    "bodyFingerprint": "f73b5e40728940555d73d33df577c90749cc8f79a013c32b867c42d6a82c72d5",
+    "savedAt": "2026-12-11T13:05:53.849Z"
   }
 ]
