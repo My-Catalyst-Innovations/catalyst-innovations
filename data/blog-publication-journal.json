@@ -25,5 +25,14 @@
     "inputFingerprint": "b9bd2cf790236ec7f223c26f7094466771f8cae298ace1d6d1359b2c675b8130",
     "bodyFingerprint": "f73b5e40728940555d73d33df577c90749cc8f79a013c32b867c42d6a82c72d5",
     "savedAt": "2026-12-11T13:05:53.849Z"
+  },
+  {
+    "edition": "2026-12-18",
+    "slug": "invoice-balance-payment-credit",
+    "publicationId": "4901a677-df1e-4e3c-b924-7267234f8904",
+    "documentFingerprint": "e2d3a54130e1a2d849e8dd144b53619a061aaafb1b90a3cb4e95f8a223894156",
+    "inputFingerprint": "34df31ee3e6a38b4b0efe419c0c8b42aab8ae2f77746f81ae459ce3d7e2069ee",
+    "bodyFingerprint": "223de276f85dbb5fc54ff726fb224824584b7cdf0cb855ce60d4074b81e9034c",
+    "savedAt": "2026-12-18T13:05:24.429Z"
   }
 ]
