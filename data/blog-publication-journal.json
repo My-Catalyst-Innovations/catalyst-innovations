@@ -34,5 +34,14 @@
     "inputFingerprint": "34df31ee3e6a38b4b0efe419c0c8b42aab8ae2f77746f81ae459ce3d7e2069ee",
     "bodyFingerprint": "223de276f85dbb5fc54ff726fb224824584b7cdf0cb855ce60d4074b81e9034c",
     "savedAt": "2026-12-18T13:05:24.429Z"
+  },
+  {
+    "edition": "2026-12-25",
+    "slug": "job-change-approved-plan",
+    "publicationId": "c01f80c2-e739-4611-93dc-4d3d2318a141",
+    "documentFingerprint": "60912fc52b8ec43312f0dfe814f544a56bc97ebc0f0e5551037f7afe69eabca6",
+    "inputFingerprint": "e08dd26af179ccd9e25e624dbcfca6bac8af845effb6f0b52a5fcab941d871a2",
+    "bodyFingerprint": "b8f0235f679f3ee61f2cad98d7b7bc8d1a91fbb9f27bf11ab3ebe71afd0f7a17",
+    "savedAt": "2026-12-25T13:06:32.392Z"
   }
 ]
